@@ -1,4 +1,4 @@
-<p><img src="arte/logo.svg" width="128" alt="Logo do Hugo Coelho: um coelho feito com sinais de código"></p>
+<p><img src="https://raw.githubusercontent.com/iProHugoo/iProHugoo/main/arte/logo.svg" width="128" alt="Logo do Hugo Coelho: um coelho feito com sinais de código"></p>
 
 <h2>Hugo Coelho</h2>
 
@@ -22,11 +22,11 @@
 
 <p><b>Código:</b> Java, JavaScript, TypeScript, React, Python, HTML e CSS</p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,js,ts,react,py,html,css&theme=dark"><img src="https://skillicons.dev/icons?i=java,js,ts,react,py,html,css&theme=light" alt="Java, JavaScript, TypeScript, React, Python, HTML e CSS"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cjs%2Cts%2Creact%2Cpy%2Chtml%2Ccss&theme=dark"><img src="https://skillicons.dev/icons?i=java%2Cjs%2Cts%2Creact%2Cpy%2Chtml%2Ccss&theme=light" alt="Java, JavaScript, TypeScript, React, Python, HTML e CSS"></picture></p>
 
 <p><b>Automação e serviços:</b> PowerShell, Docker, Git, GitHub, Power Apps e Power Automate</p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=powershell,docker,git,github&theme=dark"><img src="https://skillicons.dev/icons?i=powershell,docker,git,github&theme=light" alt="PowerShell, Docker, Git, GitHub, Power Apps e Power Automate"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=powershell%2Cdocker%2Cgit%2Cgithub&theme=dark"><img src="https://skillicons.dev/icons?i=powershell%2Cdocker%2Cgit%2Cgithub&theme=light" alt="PowerShell, Docker, Git, GitHub, Power Apps e Power Automate"></picture></p>
 
 <p><b>Ferramentas de IA:</b> Claude, Gemini e OpenBot</p>
 
