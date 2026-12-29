@@ -1,0 +1,32 @@
+name: Cobrinha dos commits
+on:
+  schedule:
+    - cron: "17 6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+permissions:
+  contents: write
+jobs:
+  desenha:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm install --no-save --ignore-scripts --no-audit --no-fund generate-snake-animation@3.5.0
+      - run: node cobrinha.mjs
+        env:
+          USUARIO: ${{ github.repository_owner }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # os desenhos ficam no ramo "output", sempre com um commit só
+      - run: |
+          cd saida
+          git init -q -b output
+          git add .
+          git -c user.name="Hugo Coelho" -c user.email="64913233+iProHugoo@users.noreply.github.com" commit -q -m "Cobrinha atualizada"
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
