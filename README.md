@@ -16,7 +16,7 @@
 <li><b>Engenharia de IA:</b> prompts, MCP, agentes e recursos de IA dentro de aplicativos</li>
 </ul>
 
-<p>Conheça meus projetos em <a href="https://iprohugoo.github.io/"><b>iprohugoo.github.io</b></a>.</p>
+<p>Conheça meus projetos em <a href="https://iProHugoo.github.io/"><b>iprohugoo.github.io</b></a>.</p>
 
 <h3>Tecnologias</h3>
 
