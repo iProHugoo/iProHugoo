@@ -16,7 +16,7 @@
 <li><b>Engenharia de IA:</b> prompts, MCP, agentes e recursos de IA dentro de aplicativos</li>
 </ul>
 
-<p>Conheça meus projetos em <a href="https://iProHugoo.github.io/"><b>iprohugoo.github.io</b></a>.</p>
+<p>Conheça meus projetos em <a href="https://iprohugoo.github.io/"><b>iprohugoo.github.io</b></a>.</p>
 
 <h3>Tecnologias</h3>
 
@@ -28,9 +28,13 @@
 
 <p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=powershell%2Cdocker%2Cgit%2Cgithub&theme=dark"><img src="https://skillicons.dev/icons?i=powershell%2Cdocker%2Cgit%2Cgithub&theme=light" alt="PowerShell, Docker, Git, GitHub, Power Apps e Power Automate"></picture></p>
 
-<p><b>Ferramentas de IA:</b> Claude, Gemini e OpenBot</p>
+<p><b>Ambientes:</b> Windows e Linux</p>
 
-<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iProHugoo/iProHugoo/main/arte/ia-escuro.svg"><img src="https://raw.githubusercontent.com/iProHugoo/iProHugoo/main/arte/ia-claro.svg" alt="Claude, Gemini e OpenBot"></picture></p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=windows%2Clinux&theme=dark"><img src="https://skillicons.dev/icons?i=windows%2Clinux&theme=light" alt="Windows e Linux"></picture></p>
+
+<p><b>Ferramentas de IA:</b> Claude, Gemini, Copilot e OpenBot</p>
+
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/iProHugoo/iProHugoo/main/arte/ia-escuro.svg"><img src="https://raw.githubusercontent.com/iProHugoo/iProHugoo/main/arte/ia-claro.svg" alt="Claude, Gemini, Copilot e OpenBot"></picture></p>
 
 <h3>Atividade no GitHub</h3>
 
